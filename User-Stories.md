@@ -10,6 +10,7 @@
    * Submit the sign-up form, the user will be 
      directed to the page that will show the users' 
      empty notebooks and empty notes.
+   * If there are some invalid input, the no
 
 ### Log In
 * As a registered user, I can log in to the site by entering my email and password.
