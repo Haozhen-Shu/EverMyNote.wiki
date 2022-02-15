@@ -8,7 +8,7 @@ MyNotes, a project inspired by [Evernote], is a platform that allows users to re
 
 List of features needed for the minimum variable product
 
-##  [Users Stories]
+##  [User Stories]
 
 List of users stories for each feature
 
@@ -21,7 +21,7 @@ Schema of the PostgreSQL database
 Diagrams that show the structure of the frontend in login page, signup page, notebook page, and notes page.
 
 [MVP Feature List]: https://github.com/Haozhen-Shu/MyNotes/wiki/MVP-Feature-List
-[Users Stories]: https://github.com/Haozhen-Shu/MyNotes/wiki/Users-Stories
+[User Stories]: https://github.com/Haozhen-Shu/MyNotes/wiki/Users-Stories
 [Database Schema]: https://github.com/Haozhen-Shu/MyNotes/wiki/Data-Schema
 [Wireframes]: https://github.com/Haozhen-Shu/MyNotes/wiki/Wireframe
 
