@@ -21,7 +21,7 @@ Schema of the PostgreSQL database
 Diagrams that show the structure of the frontend in login page, signup page, notebook page, and notes page.
 
 [MVP Feature List]: https://github.com/Haozhen-Shu/MyNotes/wiki/MVP-Feature-List
-[User Stories]: https://github.com/Haozhen-Shu/MyNotes/wiki/Users-Stories
+[User Stories]: https://github.com/Haozhen-Shu/MyNotes/wiki/User-Stories
 [Database Schema]: https://github.com/Haozhen-Shu/MyNotes/wiki/Data-Schema
 [Wireframes]: https://github.com/Haozhen-Shu/MyNotes/wiki/Wireframe
 
