@@ -50,7 +50,7 @@
 * As a logged-in user, I can delete a note by clicking a button.
 
 ## Search 
-** As a logged-in user, I can search for notebooks or notes. 
+* As a logged-in user, I can search for notebooks or notes. 
    * On the side navigation bar, the search box will be 
      present.
    * While typing, the result will populate the search 
