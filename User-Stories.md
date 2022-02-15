@@ -1,4 +1,4 @@
-# Users Stories
+# User Stories
 
 ## Users
 
