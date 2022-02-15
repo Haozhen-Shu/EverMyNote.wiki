@@ -10,7 +10,7 @@
    * Submit the sign-up form, the user will be 
      directed to the page that will show the users' 
      empty notebooks and empty notes.
-   * If there are some invalid input, the no
+   * If there are some invalid inputs, the notifications will show up in front of the input box.
 
 ### Log In
 * As a registered user, I can log in to the site by entering my email and password.
@@ -19,6 +19,7 @@
    * Submit the log-in form, the user will be directed 
      to the page that will show the users' 
      notebooks and notes.
+   * If the email or password is valid, the error message will show up in front of the input box.
 
 ### **Demo User**
 * As an unregistered user, I would like to access the site and use all features.
@@ -34,19 +35,22 @@
    * Click the Notes link, I will see a list of notes I 
      created on the right side.
    * Click the "Log Out" button, I will be redirected to 
-     the splash page to ask me to login.
+     the splash page to ask me to log in.
    * Click the links for Linkedin and Github, I will be 
      redirected to the relative site.
 
 ## Notebook
 * As a logged-in user, I can view a list of notebooks I created.
 * As a logged-in user, I can create a new notebook by clicking a button.
+   * If the length of the title is longer than 45, the error message will show up.
 * As a logged-in user, I can edit a notebook by clicking a button.
 * As a logged-in user, I can delete a notebook by clicking a button.
 
 ## Notes
 * As a logged-in user, I can view a list of notes I created.
 * As a logged-in user, I can create a new note by clicking a button.
+   * If the length of the title is longer than 45, the error message will show up.
+   * If the length of the content is longer than 455, the error message will show up.
 * As a logged-in user, I can edit a note by clicking a button.
 * As a logged-in user, I can delete a note by clicking a button.
 
