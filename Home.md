@@ -16,14 +16,6 @@ List of users stories for each feature
 
 Schema of the PostgreSQL database
 
-##  [Frontend Routes]
-
-Routes that return an HTML page that users can interact with
-
-##  [Backend Routes]
-
-Routes that return Object that will be used by the frontend routes for accessing the database from the backend
-
 ##  [Wireframes]
 
 Diagrams that show the structure of the frontend in login page, signup page, notebook page, and notes page.
