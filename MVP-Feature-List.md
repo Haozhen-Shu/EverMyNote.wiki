@@ -1,5 +1,4 @@
-# MVP Feature List
-MyNotes, an Evernote clone website, is for users to manage their notes.
+EverMyNotes, an Evernote clone website, is for users to manage their notes.
 
 ## 1. Hosting on Heroku
 
