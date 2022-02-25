@@ -45,17 +45,17 @@
 * As a logged-in user, I can delete a notebook by clicking a button.
 
 ## Notes
-* As a logged-in user, I can view a list of notes I created.
-* As a logged-in user, I can create a new note by clicking a button.
+* As a logged-in user, I can view a list of notes I created under a specific notebook.
+* As a logged-in user, I can create a new note under a specific notebook by clicking a button.
    * If the length of the title is longer than 45, the error message will show up.
    * If the length of the content is longer than 455, the error message will show up.
-* As a logged-in user, I can edit a note by clicking a button.
-* As a logged-in user, I can delete a note by clicking a button.
+* As a logged-in user, I can edit a note under a specific notebook by clicking a button.
+* As a logged-in user, I can delete a note under a specific notebook by clicking a button.
 
 ## Search 
-* As a logged-in user, I can search for notebooks or notes. 
+* As a logged-in user, I can search for notebooks with relative notes. 
    * On the side navigation bar, the search box will be 
      present.
    * While typing, the result will populate the search 
      results box which allows me to select an option.
-   * Selecting an option will direct me to the notebook.
+   * Selecting an option will direct me to the related notebook.
