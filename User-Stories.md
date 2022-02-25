@@ -58,5 +58,4 @@
      present.
    * While typing, the result will populate the search 
      results box which allows me to select an option.
-   * Selecting an option will direct me to the notebook 
-     or the note.
+   * Selecting an option will direct me to the notebook.
