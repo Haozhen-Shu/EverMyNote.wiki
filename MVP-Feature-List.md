@@ -21,4 +21,4 @@ EverMyNote, an Evernote clone website, is for users to manage their notes.
 * Logged in users can delete their own notes.
 
 ## 5. Search
-* Logged in users can search for specific notes or notebooks.
+* Logged in users can search for specific notebooks with notes.
