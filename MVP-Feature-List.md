@@ -1,4 +1,4 @@
-EverMyNotes, an Evernote clone website, is for users to manage their notes.
+EverMyNote, an Evernote clone website, is for users to manage their notes.
 
 ## 1. Hosting on Heroku
 
