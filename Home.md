@@ -1,8 +1,8 @@
-# Welcome to the MyNotes wiki!
+# Welcome to the EverMyNote wiki!
 
 This project structure will be based off of [Evernote].
 
-MyNotes, a project inspired by [Evernote], is a platform that allows users to read, create, edit, and delete their notebooks and notes.
+EverMyNote, a project inspired by [Evernote], is a platform that allows users to read, create, edit, and delete their notebooks and notes.
 
 ##  [MVP Feature List]
 
@@ -20,8 +20,8 @@ Schema of the PostgreSQL database
 
 Diagrams that show the structure of the frontend in login page, signup page, notebook page, and notes page.
 
-[MVP Feature List]: https://github.com/Haozhen-Shu/MyNotes/wiki/MVP-Feature-List
-[User Stories]: https://github.com/Haozhen-Shu/MyNotes/wiki/User-Stories
-[Database Schema]: https://github.com/Haozhen-Shu/MyNotes/wiki/Data-Schema
-[Wireframes]: https://github.com/Haozhen-Shu/MyNotes/wiki/Wireframe
+[MVP Feature List]: https://github.com/Haozhen-Shu/EverMyNote/wiki/MVP-Feature-List
+[User Stories]: https://github.com/Haozhen-Shu/EverMyNote/wiki/User-Stories
+[Database Schema]: https://github.com/Haozhen-Shu/EverMyNote/wiki/Data-Schema
+[Wireframes]: https://github.com/Haozhen-Shu/EverMyNote/wiki/Wireframe
 
